@@ -1,7 +1,7 @@
 # 🧃Hello there!
 I'm an old school designer, jack of all trades person trying to learn some coding. Right now I'm practicing HTML/CSS/JS. Next up, I'm interested in game development.
 <br><br>
-I'm aware coding isn't my strenght, but I could definitely jump in and be useful at crative work, storytelling, weird scheming and pre-prod design.
+Coding might not be my strenght, but I could definitely jump in and be useful at creative work, storytelling, weird scheming and pre-prod design.
 
 [ABOUT ME](https://rebelmastermind.github.io/rebelmastermind/)
 
