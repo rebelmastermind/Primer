@@ -4,70 +4,72 @@
   --color-principal: #03070f;
   --color-link: #d2f8ff;
   --fuente-principal: "Lexend Deca", sans-serif;
-  .neon {
-    color: white;
-    text-shadow: 2px 2px 0px rgba(255, 0, 255, 1),
-      -1px -1px 0px rgba(0, 0, 0, 1), -2px -3px 0px rgba(0, 255, 255, 1),
-      1px 1px 2px rgba(0, 0, 0, 0.5), 0 0 4px rgb(0, 195, 255),
-      0 0 10px darkblue;
-    position: relative;
-    z-index: 10;
-  }
-  .neonicon {
-    filter: drop-shadow(2px 2px 0px rgba(255, 0, 255, 1));
-  }
-  .image-cropper {
-    filter: drop-shadow(6px 6px 14px rgba(4, 0, 8, 0.6));
+}
 
-    width: 200px;
-    height: 200px;
-    position: absolute;
-    top: 40px;
-    right: 5%;
-    z-index: 1;
-    overflow: clip;
-    border-radius: 50%;
-  }
-  .tagline {
-    position: relative;
-    z-index: 10;
-  }
+.neon {
+  color: white;
+  text-shadow: 2px 2px 0px rgba(255, 0, 255, 1), -1px -1px 0px rgba(0, 0, 0, 1),
+    -2px -3px 0px rgba(0, 255, 255, 1), 1px 1px 2px rgba(0, 0, 0, 0.5), 0 0 4px rgb(0, 195, 255),
+    0 0 10px darkblue;
+  position: relative;
+  z-index: 10;
+}
 
-  img {
-    display: inline;
-    margin: 0 auto;
-    height: 100%;
-    width: auto;
-  }
+.neonicon {
+  filter: drop-shadow(2px 2px 0px rgba(255, 0, 255, 1));
+}
 
-  body {
-    margin: 0px;
-    padding-bottom: 10rem;
-    font-family: "Lexend Deca";
-    background: var(--color-fondo);
-    color: var(--color-texto);
-    line-height: 1.6;
-    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5), 0 0 2px rgb(0, 195, 255),
-      0 0 5px darkblue;
-    background-image: url(https://c4.wallpaperflare.com/wallpaper/836/51/737/lights-night-cityscape-wallpaper-preview.jpg);
-    background-size: cover;
-    background-attachment: fixed;
-    background-position: center;
-    background-repeat: no-repeat;
-  }
+.image-cropper {
+  filter: drop-shadow(6px 6px 14px rgba(4, 0, 8, 0.6));
 
-  header {
-    background: var(--color-principal);
-    color: var(--color-texto);
-    padding-top: 2rem;
-    padding-left: 20%;
-    padding-right: 20%;
+  width: 200px;
+  height: 200px;
+  position: absolute;
+  top: 40px;
+  right: 5%;
+  z-index: 1;
+  overflow: clip;
+  border-radius: 50%;
+}
 
-    padding-bottom: 1rem;
-    text-align: left;
-    overflow-wrap: break-word;
-    white-space: normal;
-  }
+.tagline {
+  position: relative;
+  z-index: 10;
+}
+
+img {
+  display: inline;
+  margin: 0 auto;
+  height: 100%;
+  width: auto;
+}
+
+body {
+  margin: 0px;
+  padding-bottom: 10rem;
+  font-family: "Lexend Deca";
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.6;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5), 0 0 2px rgb(0, 195, 255), 0 0 5px darkblue;
+  background-image: url(https://c4.wallpaperflare.com/wallpaper/836/51/737/lights-night-cityscape-wallpaper-preview.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+header {
+  background: var(--color-principal);
+  color: var(--color-texto);
+  padding-top: 2rem;
+  padding-left: 20%;
+  padding-right: 20%;
+
+  padding-bottom: 1rem;
+  text-align: left;
+  overflow-wrap: break-word;
+  white-space: normal;
 }
 
 main {
@@ -98,6 +100,24 @@ a {
 a:hover {
   text-decoration: underline;
 }
+
+#projects-list li {
+  margin: 0.6rem 0;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.project-icon {
+  width: 92px;
+  height: 92px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 blockquote {
   font: 18px;
   font-weight: 200;
